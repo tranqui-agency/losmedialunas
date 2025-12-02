@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadería Los Medialunas - Medialunas Artesanales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FFF8E7',
+                        brown: '#8B4513',
+                        gold: '#D4AF37'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-gray-800">
+    <!-- Header -->
+    <header class="bg-brown text-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">🥐 Los Medialunas</div>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#inicio" class="hover:text-gold transition">Inicio</a></li>
+                <li><a href="#productos" class="hover:text-gold transition">Productos</a></li>
+                <li><a href="#nosotros" class="hover:text-gold transition">Nosotros</a></li>
+                <li><a href="#contacto" class="hover:text-gold transition">Contacto</a></li>
+            </ul>
+            <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+        </nav>
+        <div id="mobileMenu" class="hidden md:hidden bg-brown/95 px-4 pb-4">
+            <a href="#inicio" class="block py-2 hover:text-gold">Inicio</a>
+            <a href="#productos" class="block py-2 hover:text-gold">Productos</a>
+            <a href="#nosotros" class="block py-2 hover:text-gold">Nosotros</a>
+            <a href="#contacto" class="block py-2 hover:text-gold">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="inicio" class="bg-gradient-to-br from-amber-100 to-orange-100 py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold text-brown mb-6">Panadería Los Medialunas</h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-8">Medialunas artesanales hechas con amor desde 1985</p>
+            <a href="#productos" class="bg-brown text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-gold hover:text-brown transition inline-block">Ver Productos</a>
+        </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-brown mb-12">Nuestros Productos</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-cream rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="h-48 bg-gradient-to-br from-amber-200 to-orange-200 flex items-center justify-center text-6xl">🥐</div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-brown mb-2">Medialunas de Manteca</h3>
+                        <p class="text-gray-600 mb-4">Clásicas y esponjosas, con capas perfectas de manteca</p>
+                        <p class="text-gold font-bold text-xl">$800 / docena</p>
+                    </div>
+                </div>
+                <div class="bg-cream rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="h-48 bg-gradient-to-br from-yellow-200 to-amber-200 flex items-center justify-center text-6xl">🥐</div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-brown mb-2">Medialunas de Grasa</h3>
+                        <p class="text-gray-600 mb-4">Tradicionales argentinas, crujientes y sabrosas</p>
+                        <p class="text-gold font-bold text-xl">$700 / docena</p>
+                    </div>
+                </div>
+                <div class="bg-cream rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition">
+                    <div class="h-48 bg-gradient-to-br from-orange-200 to-red-200 flex items-center justify-center text-6xl">🥐</div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-brown mb-2">Medialunas Rellenas</h3>
+                        <p class="text-gray-600 mb-4">Dulce de leche, membrillo o crema pastelera</p>
+                        <p class="text-gold font-bold text-xl">$1200 / docena</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros" class="py-16 bg-gradient-to-br from-amber-50 to-orange-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-4xl font-bold text-brown mb-8">Nuestra Historia</h2>
+                <p class="text-lg text-gray-700 mb-6">Desde 1985, Panadería Los Medialunas ha sido el corazón del barrio, ofreciendo las mejores medialunas artesanales de la ciudad.</p>
+                <p class="text-lg text-gray-700 mb-6">Cada medialuna es elaborada con ingredientes de primera calidad y siguiendo recetas tradicionales que han pasado de generación en generación.</p>
+                <div class="grid md:grid-cols-3 gap-6 mt-12">
+                    <div class="bg-white p-6 rounded-lg shadow">
+                        <div class="text-4xl mb-3">👨‍🍳</div>
+                        <h3 class="font-bold text-brown mb-2">Maestros Panaderos</h3>
+                        <p class="text-gray-600">Más de 35 años de experiencia</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow">
+                        <div class="text-4xl mb-3">🌾</div>
+                        <h3 class="font-bold text-brown mb-2">Ingredientes Premium</h3>
+                        <p class="text-gray-600">Seleccionados cuidadosamente</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow">
+                        <div class="text-4xl mb-3">❤️</div>
+                        <h3 class="font-bold text-brown mb-2">Hecho con Amor</h3>
+                        <p class="text-gray-600">Cada día, para vos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-16 bg-brown text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Visitanos</h2>
+            <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-gold">Horarios</h3>
+                    <p class="mb-2">📅 Lunes a Viernes: 7:00 - 20:00</p>
+                    <p class="mb-2">📅 Sábados: 7:00 - 14:00</p>
+                    <p class="mb-6">📅 Domingos: 8:00 - 13:00</p>
+                    <h3 class="text-2xl font-bold mb-4 text-gold">Ubicación</h3>
+                    <p class="mb-2">📍 Av. Corrientes 1234</p>
+                    <p class="mb-2">Buenos Aires, Argentina</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-gold">Contacto</h3>
+                    <p class="mb-2">📞 (011) 4567-8900</p>
+                    <p class="mb-2">📱 WhatsApp: +54 9 11 2345-6789</p>
+                    <p class="mb-6">✉️ info@losmedialunas.com.ar</p>
+                    <h3 class="text-2xl font-bold mb-4 text-gold">Pedidos</h3>
+                    <p class="mb-4">Hacé tu pedido con 24hs de anticipación para eventos especiales</p>
+                    <a href="tel:+541145678900" class="bg-gold text-brown px-6 py-3 rounded-full font-semibold hover:bg-white transition inline-block">Llamar Ahora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg mb-2">🥐 Panadería Los Medialunas</p>
+            <p class="text-gray-400">© 2024 - Medialunas artesanales desde 1985</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
